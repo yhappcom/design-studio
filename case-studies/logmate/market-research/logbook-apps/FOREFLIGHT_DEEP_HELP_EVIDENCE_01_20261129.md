@@ -1,0 +1,60 @@
+# ForeFlight — detailed official logbook evidence 01
+2026-11-29 | External market provenance only, not product requirements.
+Official [Logbook index](https://support.foreflight.com/hc/en-us/sections/13288624468759-Logbook). Visible six direct subsections: General 29, Importing 13, Currency 4, Simulator 2, Exporting 3, Reports direct 2 plus nested Part 61 five and Part 141 three = 61 visible article links (not guaranteed exhaustive: See all sections collapsed). This tranche reviewed 26 distinct listed article bodies/retrieved passages and 3 separate AI support articles. Remaining visible articles not reviewed; additional sections may exist. No claim of whole corpus, complete body of long PDF, screenshot inspection, actual paid/mobile/browser runtime, private account or regulatory validation. No external UI, asset, proprietary schema or text to be transferred to product specs.
+| Article | Documented finding | Independent disposition |
+|---|---|---|
+| [Catch-up](https://support.foreflight.com/hc/en-us/articles/360039711954) | Transition date, recent individual records, older total/type/tail summary entries. | Separate PreviousTotalBaseline and OpeningBalance; no fabricated Flight or currency history. |
+| [Backup](https://support.foreflight.com/hc/en-us/articles/214896818) | Account cloud sync when enabled; recurring email exports. | Independent verified recoverable backup; sync/export not full restore. |
+| [Region](https://support.foreflight.com/hc/en-us/articles/38613933982743) | FAA/EASA selection changes fields/format; retains data; only one active view. | Projection not canonical mutation; rule jurisdiction/version separately approved. |
+| [Delete aircraft](https://support.foreflight.com/hc/en-us/articles/1500002615582) | Mobile swipe/profile and web delete; guide says linked entries remain. | Non-destructive reference lifecycle and unresolved history review. |
+| [Unlock signed](https://support.foreflight.com/hc/en-us/articles/360035269394) | Remove instructor signature, edit and request again. | Signed revision binding candidate, explicit invalidation. |
+| [OOOI](https://support.foreflight.com/hc/en-us/articles/360021205414) | Manual/flight plan transfer/track log; first point within 30 min before liftoff, speed threshold 60kt for OFF, landing detection ON, IN estimated 15 min later. | Track inference not verified gate clocks, no automatic actual. |
+| [Certificates and ratings](https://support.foreflight.com/hc/en-us/articles/115007768947) | Certificate parent, rating child; e.g. ATP and aircraft rating. | Future qualification model, no license or regulatory scope adopted. |
+| [Expired subscription](https://support.foreflight.com/hc/en-us/articles/115004530967) | 2026-09-01: existing records editable/exportable, new records/drafts/import/custom fields/currencies restricted. | Candidate data access independent of premium entitlement; no pricing decision. |
+| [Same-day order](https://support.foreflight.com/hc/en-us/articles/235233328) | Date, OUT, duty-on, creation time; imported rows with neither clock have unspecified order. | Preserve stable canonical placement and reviewed order; no reflow via edited time. |
+| [Custom report](https://support.foreflight.com/hc/en-us/articles/219482977) | Numeric/hours/count fields appear in experience report on mobile/web. | Approved typed aggregate only; existing three custom types. |
+| [Gear configuration](https://support.foreflight.com/hc/en-us/articles/216652188) | Separate aircraft profiles with tail label suffix. | Stable identity and observed registration, no invented tail. |
+| [External track recorder](https://support.foreflight.com/hc/en-us/articles/215180278) | Recorder alone no auto-draft; manual Send To described as non-draft despite heading referring to draft. | Contradiction retained; LogMate external source review required regardless of entry route. |
+| [Draft](https://support.foreflight.com/hc/en-us/articles/213436477) | Opt-in track/plan; both can create two drafts for same flight; approve before counts. | Review candidate sources, replay protection; no draft in canonical aggregate. |
+| [Duration format](https://support.foreflight.com/hc/en-us/articles/212838268) | Tenths, hundredths, HH:MM. | Keep approved integer-minute storage and HH+MM. |
+| [Missing signature](https://support.foreflight.com/hc/en-us/articles/212838458) | Unlock invalidates signature; re-sign needed. | No automatic reattachment on edit/revert. |
+| [Digital import](https://support.foreflight.com/hc/en-us/articles/215641157) | Web CSV/TSV, template and review; multiple source formats. | Versioned source admission; actual bytes/sample tests OPEN. |
+| [Paper migration](https://support.foreflight.com/hc/en-us/articles/215562527) | Transcribe template and web import; repeat file duplicates. | Prior total alternative, no destructive pre-clear. |
+| [Template format](https://support.foreflight.com/hc/en-us/articles/215647217) | Aircraft table + flight table, linked tail ID; date/clock and decimal or HH:mm fields; blank equipment defaults aircraft; repeated person/approach encodings; seven custom types. | Stable record/ref/field identity, explicit equipment/units/unknown; no schema copying or personal emails by default. |
+| [Custom template](https://support.foreflight.com/hc/en-us/articles/215636877) | Type prefix + user label; case-sensitive type names, seven types. | Typed ID mapping not label matching; unsupported type hold. |
+| [Currency after import](https://support.foreflight.com/hc/en-us/articles/213427097) | Check date, aircraft category/class/gear, event counts, approaches, tags. | Explain missing inputs and avoid compliance claim. |
+| [Endorsement import](https://support.foreflight.com/hc/en-us/articles/215600517) | Not supported through CSV migration. | State coverage and preserve unsupported evidence; export not restore. |
+| [Inaccurate currency](https://support.foreflight.com/hc/en-us/articles/115007928408) | Qualifying records and aircraft metadata checked. | Evidence trace, rule version and unknown state. |
+| [Simulator profile](https://support.foreflight.com/hc/en-us/articles/360010995934) | Equipment type/name, represented type/category/class. | Separate FSTD identity and approved type mapping. |
+| [Simulator entry](https://support.foreflight.com/hc/en-us/articles/360000276928) | Use simulator profile, separate simulated/training values; avoid filling flight total/PIC/SIC/count fields to avoid flight totals. | Independent SimulatorRecord and aggregation. |
+| [Export](https://support.foreflight.com/hc/en-us/articles/215600817) | Web email export options CSV/PDF. | Explicit file purpose and coverage, no proof of complete backup. |
+| [Auto-export](https://support.foreflight.com/hc/en-us/articles/27890005247639) | 30-day email delivery; CSV excludes images/signatures etc.; PDF includes more presentation; reimport duplicates, toggle resets schedule. | Separate file persistence, privacy and receipt; no automated email decision. |
+| [AI connector](https://support.foreflight.com/hc/en-us/articles/41093232648471) | Research preview, external assistant query and draft creation. | Future optional controlled interface, no direct ledger write. |
+| [AI mutation boundaries](https://support.foreflight.com/hc/en-us/articles/41094144288151) | No deletion, flight plan create/edit and logbook draft creation only; approved ledger reads. | Draft-only prospective write, owner authorization, no autonomous actual commit. |
+| [AI actions](https://support.foreflight.com/hc/en-us/articles/41093825294103) | Approved/draft/pending logbook reads and currency, draft creation. | Separate source/read scopes, no authoritative AI calculation. |
+
+## Versioned manual evidence
+[Guide v18.1, Feb 2026](https://cloudfront.foreflight.com/docs/ff/18.1/ForeFlight%20Logbook%20Guide.pdf). Printed pages through 215 (change history), selected passages across 13 chapters; not full-page review. Current official [guide link](https://www.foreflight.com/logbook-guide) fails size limit (~22.5 MB). v18.1 text available; rendered page requests physical indices 38/52/193 failed size limit (~21 MB). Older [v16.1](https://cloudfront.foreflight.com/docs/ff/16.1/ForeFlight%20Logbook.pdf) screenshot requests 35/13 also failed. Visual descriptions returned alongside text are not independent screenshot inspection.
+| Guide printed pages | Observations | Disposition |
+|---|---|---|
+| 11–17 | iPad navigation/detail split, phone sequential, draft section hidden when empty, period summaries; new/return prefill and suggested values via explicit button, normal entry auto-saved | Adaptive list/detail candidate; keep explicit canonical Save and manual value priority |
+| 30–32 | web file preview/cancel and two-table linked IDs | Source profile admission, review, receipt |
+| 38–45 | within selected period, free terms OR and structured filters AND, separate DEP/ARR, name and role, result count/total | Explicit query semantics and matching record-set aggregation, no inferred identity |
+| 48–60 | automatic normal edits, track attachments/removal, date and aircraft suggestions | No direct external write, no track requirement |
+| 63–67 | multiple Total calculation bases, decimal precision modes | Preserve distinct Block/Actual/Duty semantics |
+| 81–93 | training and simulator, remote/in-person signing, request/decline/re-sign, separate comments, role and custom fields | Future signed revision and owner/privacy; no assumed credit |
+| 94–104 | photos sync/delete, comments excluded from PDF per mobile chapter, continuation copies date/aircraft/previous ARR and meter values, hidden fields retain data; custom kind locked | No image retention default; keep context-only new draft; stable typed fields |
+| 105–114 | standard/custom currency and traceable qualifying, nonqualifying, missing details; remove summary doesn't erase facts | Explain result evidence and unknown state; regulator validation separate |
+| 133–145 | aircraft profiles and copy/delete, people | Preserve historical identity and minimize crew data |
+| 147–169 | certificate→rating relationship; mobile-only creation; endorsement tools, signature profile | Future separate credential store and legal/security scope |
+| 171–181 | region, collapsible sections, time auto-fill, fields, reports and auto-export settings | Separate UI preference and data, no unsupported automatic credit |
+| 185–186 | shared summary linked to original; cannot unlink independently in described guide | Independent consent/revoke, no public sharing default |
+| 188–206 | web list/detail, field editing, draft review, reports, aircraft and currency; web does not auto-calculate Total from clocks or support custom currency; new people mobile-only | Shared semantic core across native/PWA, per-task acceptance |
+| 211–215 | destructive erase, CSV exclusions, repeat import duplicates; guide change history Dec 2025 EASA / Oct 2025 revised event sections / Feb 2026 v18.1 style | Independent verified recovery and no pre-clear |
+### Cross-document questions
+Mobile chapter p98 says personal comments excluded from PDF, web chapter p193 says comments included; exact same field and output scope unresolved. Web p191 vs mobile p65 calculation asymmetry. Web p197 custom currencies unsupported, feature release July 2025 describes mobile; current runtime not tested. External track manual transfer wording conflicts in help. Template TotalTime decimal-only note vs visible template formatting row Decimal or HH:MM; actual sample parser must verify. No numeric rule accepted as authority.
+
+## Release evidence
+- [17.7 July 2025](https://www.foreflight.com/releases/17-7): custom currency duration/fixed range, up to six field types; subscription gating; home-screen widget.
+- [18.6 July 2026](https://www.foreflight.com/releases/18-6): AI connector and qualifying-progress guidance. No operational or AI accuracy validation.
+- [Guide support entry](https://support.foreflight.com/hc/en-us/articles/214870348-ForeFlight-Logbook-Guide) updated Nov 9 2026 explicitly says article update date != guide update date.
