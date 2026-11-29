@@ -76,3 +76,7 @@ All six phases are complete for concept generation. Production typography, large
 - [03–06 Integrated Flight Logbook Research](INTEGRATED_FLIGHT_LOGBOOK_RESEARCH_20261129.md): statistics/search/experience, import/roster/integrity, output/backup/restore/sync, originality gate, existing Work mapping and 26 synthetic checks / 20 proposed acceptance scenarios. Primary integrated navigation for these six phases; earlier detailed modules and evidence retained.
 
 All entries are targeted research synthesis and studio advice, not exhaustive guide coverage, approved new scope, production validation or final visual design. Current product MASTER and Work inventory prevail. Product repo read-only; no roster automation change.
+
+## Airline logbook cross-product research — 2026-11-29
+
+- [Comparison 01: Airline workflow, automatic time acquisition and source authority](AIRLINE_LOGBOOK_WORKFLOW_COMPARISON_01_20261129.md): targeted market-derived synthesis; new planned-vs-actual regression, scanner identity gate and 12 synthetic checks. External source provenance kept separately under market research, not product-facing requirements. Existing product policies and Work gates prevail; no new implementation approval.
