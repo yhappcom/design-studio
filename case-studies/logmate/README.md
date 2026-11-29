@@ -61,3 +61,9 @@ All six phases are complete for concept generation. Production typography, large
 - [전 스튜디오 통합](../../research/INTEGRATED_MASTER_SYNTHESIS_20261107.md)과 [모순 등록부](../../research/INTEGRATED_EVIDENCE_CONTRADICTION_REGISTER_20261107.md): 모든 도메인의 최신 권한/증거 탐색.
 
 주의: 2026-09-20 code-rendered Home Candidate 05/07과 whole-product portfolio Candidate 05/07은 **동일 산출물이 아닙니다**. 이전 케이스의 brand/visual 원칙은 참고하지만 최신 MASTER의 product decisions가 우선합니다.
+
+
+## 2026-11-29 — Flight logbook workflow synthesis
+
+- [Flight Logbook Workflow Requirements and Validation Framework](FLIGHT_LOGBOOK_WORKFLOW_REQUIREMENTS_20261129.md): LogMate-specific task requirements, integrity-review candidates, schedule/import boundaries and proposed validation scenarios. Studio advice, not product approval or runtime evidence.
+- Policy correction for use of the 2026-11-07 application map: current MASTER supersedes its three-path setup and Manual Sync-only descriptions (four approved setup paths, automatic + manual Delta, conditional Native automatic Backup; implementation and acceptance remain separate). Historical evidence map retained unchanged. No new Work or UI approval.
