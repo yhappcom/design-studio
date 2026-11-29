@@ -92,3 +92,9 @@ The earlier nine-product comparison is targeted reconnaissance, not completion o
 - [30-page source evidence corpus](market-research/logbook-apps/FLIGHTLOG_DEEP_HELP_EVIDENCE_20261129.md) — 22 detailed core/operator pages and eight peripheral scope-screened pages, with per-page findings and dispositions.
 
 Coverage: 76 official pages accessed, 68 detailed, eight scope-screened. Remaining six comparison products: detailed review OPEN. The earlier primary-reference study remains targeted, not exhaustive. Embedded media, representative source files, paid features, actual app/device behavior and legal compliance remain unverified. External brand references stay in source evidence, not independent product requirements. Product repository, Figma and existing automations were not modified.
+
+### Deep review tranche 02 — 2026-11-29
+- [Independent application synthesis](LOGBOOK_DEEP_HELP_REVIEW_02_20261129.md): H17–H32 findings and DH17–DH32 proposed acceptance, no product execution.
+- [51-article source evidence](market-research/logbook-apps/RB_LOGBOOK_DEEP_HELP_EVIDENCE_20261129.md): all 51 indexed public help article bodies accessed; long-text/media/actual-device limitations recorded.
+- [30-article source evidence, partial corpus](market-research/logbook-apps/CREWLOUNGE_DEEP_HELP_EVIDENCE_01_20261129.md): 22 of 61 core, 8 of 32 shared roster/EFB articles; remaining 63 article bodies and linked manual PDF OPEN.
+Cumulative new deep track: 157 distinct public article/manual pages accessed (76 prior + 81 current); not a count of all full-body or runtime verifications. Three products have indexed-text coverage (one with eight peripheral pages scope-screened); fourth partial. Four other comparison products remain deep-review OPEN; primary-reference core study remains targeted. No product, Figma or automation change.
