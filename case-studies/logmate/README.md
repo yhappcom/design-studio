@@ -67,3 +67,12 @@ All six phases are complete for concept generation. Production typography, large
 
 - [Flight Logbook Workflow Requirements and Validation Framework](FLIGHT_LOGBOOK_WORKFLOW_REQUIREMENTS_20261129.md): LogMate-specific task requirements, integrity-review candidates, schedule/import boundaries and proposed validation scenarios. Studio advice, not product approval or runtime evidence.
 - Policy correction for use of the 2026-11-07 application map: current MASTER supersedes its three-path setup and Manual Sync-only descriptions (four approved setup paths, automatic + manual Delta, conditional Native automatic Backup; implementation and acceptance remain separate). Historical evidence map retained unchanged. No new Work or UI approval.
+
+## 2026-11-29 — Integrated workflow research, phases 01–06
+
+- [01 Flight Entry & Calculation](FLIGHT_ENTRY_CALCULATION_RESEARCH_20261129.md): input workflow and calculation state, 24 synthetic oracle checks.
+- [02 Data Structure & Configuration](DATA_STRUCTURE_CONFIGURATION_RESEARCH_20261129.md): stable field identities, reference data, preferences and configuration sharing.
+- [Live OOOI Scanner](ACARS_OOOI_CAPTURE_RESEARCH_20261129.md): native and managed EFB PWA feasibility; user-reported EFB camera availability, actual browser/OCR/offline evidence OPEN.
+- [03–06 Integrated Flight Logbook Research](INTEGRATED_FLIGHT_LOGBOOK_RESEARCH_20261129.md): statistics/search/experience, import/roster/integrity, output/backup/restore/sync, originality gate, existing Work mapping and 26 synthetic checks / 20 proposed acceptance scenarios. Primary integrated navigation for these six phases; earlier detailed modules and evidence retained.
+
+All entries are targeted research synthesis and studio advice, not exhaustive guide coverage, approved new scope, production validation or final visual design. Current product MASTER and Work inventory prevail. Product repo read-only; no roster automation change.
