@@ -81,3 +81,14 @@ All entries are targeted research synthesis and studio advice, not exhaustive gu
 
 - [Comparison 01: Airline workflow, automatic time acquisition and source authority](AIRLINE_LOGBOOK_WORKFLOW_COMPARISON_01_20261129.md): targeted market-derived synthesis; new planned-vs-actual regression, scanner identity gate and 12 synthetic checks. External source provenance kept separately under market research, not product-facing requirements. Existing product policies and Work gates prevail; no new implementation approval.
 - [Comparison 02–06: Consolidated workflow comparison](AIRLINE_LOGBOOK_WORKFLOW_COMPARISON_02_06_20261129.md): seven additional products, paper migration, direct document import, candidate isolation, offline task matrix, data portability and integrity. 14 synthetic checks; 18 proposed acceptance scenarios. Planned nine-product targeted research complete, not full help-corpus or runtime acceptance. Separate source provenance only in market research. No product/Figma/automation change.
+
+
+## 2026-11-29 — Official help deep-review track reopened
+
+The earlier nine-product comparison is targeted reconnaissance, not completion of the detailed official-help research. The independent deep-review track is reopened at the user's request.
+
+- [Independent deep-review synthesis](LOGBOOK_DEEP_HELP_REVIEW_20261129.md) — 16 design/behavior findings and 16 proposed acceptance checks; not product approval or executed tests.
+- [46-article source evidence corpus](market-research/logbook-apps/FLYLOG_DEEP_HELP_EVIDENCE_20261129.md) — 46 accessible help article bodies, with per-article findings and dispositions.
+- [30-page source evidence corpus](market-research/logbook-apps/FLIGHTLOG_DEEP_HELP_EVIDENCE_20261129.md) — 22 detailed core/operator pages and eight peripheral scope-screened pages, with per-page findings and dispositions.
+
+Coverage: 76 official pages accessed, 68 detailed, eight scope-screened. Remaining six comparison products: detailed review OPEN. The earlier primary-reference study remains targeted, not exhaustive. Embedded media, representative source files, paid features, actual app/device behavior and legal compliance remain unverified. External brand references stay in source evidence, not independent product requirements. Product repository, Figma and existing automations were not modified.
